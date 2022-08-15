@@ -1,4 +1,3 @@
-Deontología y ética:
 1,2) Se estarían violando los artículos 5, 9 y 11 de la Ley 25.326 ya que los datos personales de las personas fueron publicados en el sitio web y guardados en el servidor sin su consulta y consentimiento. 
 Por lo tanto, hubo tratamiento de datos ilícitos (art 5), consulta de datos no autorizada (art 9) y no se avisó al dueño de los datos sobre su finalidad, es decir sobre la publicación de los mismos en el sitio web y servidor (art 11).
 3) Antes de denunciarlos debo que pedirles que borren los datos del sitio web y de la base de datos. (Art 16). Y en el caso de que se nieguen podría denunciarlos en la Dirección Nacional de Protección de Datos Personales por incumplimientos de la Ley de Protección de Datos Personales al no suprimir mis datos personales.
