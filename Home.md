@@ -1,6 +1,6 @@
 # Bienvenidos a la Wiki del Grupo 1 - Aula 36
 
-## 💪 Integrantes:
+## Integrantes:
 
 - Carballeira, Angel
 - Covaro, Maximiliano
